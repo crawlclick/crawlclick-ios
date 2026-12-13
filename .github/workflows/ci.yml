@@ -29,11 +29,11 @@ jobs:
   linux:
     name: Linux (core tests)
     runs-on: ubuntu-latest
+    # The official toolchain image, so the job does not depend on a setup action supporting the
+    # runner's Ubuntu release.
+    container: swift:5.10
     steps:
       - uses: actions/checkout@v4
-      - uses: swift-actions/setup-swift@v2
-        with:
-          swift-version: "5.10"
       - name: Test
         # CrawlClickUI compiles to nothing here (no SwiftUI); the core target and its tests run in full.
         run: swift test
