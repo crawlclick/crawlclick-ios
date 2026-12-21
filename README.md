@@ -1,5 +1,8 @@
 # CrawlClick for iOS
 
+[![CI](https://github.com/crawlclick/crawlclick-ios/actions/workflows/ci.yml/badge.svg)](https://github.com/crawlclick/crawlclick-ios/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/crawlclick/crawlclick-ios)](LICENSE)
+
 Swift Package for apps that show CrawlClick placements or receive CrawlClick Earn clicks. It supports
 iOS 15+ and macOS 12+, needs Swift 5.9, and has no third-party dependencies.
 
@@ -127,6 +130,14 @@ them on macOS and Linux and builds both libraries for the iOS Simulator.
 
 Pricing and partner terms are at https://www.crawlclick.com/pricing/. CrawlClick bills for confirmed
 serves and does not promise any click or outcome from them.
+
+## Releasing
+
+1. Record changes under `## [Unreleased]` in [CHANGELOG.md](CHANGELOG.md).
+2. To release, rename that section to `## [X.Y.Z] - YYYY-MM-DD` (the current `## Unreleased (0.1.0)` heading must become `## [0.1.0] - YYYY-MM-DD` for the first release) and merge it.
+3. Tag and push: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+
+The release workflow publishes a GitHub Release with that changelog section as its notes, and fails if the section is missing.
 
 ## License
 
