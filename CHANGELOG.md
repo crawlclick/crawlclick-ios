@@ -1,5 +1,7 @@
 # Changelog
 
+## [Unreleased]
+
 ## Unreleased (0.1.0)
 
 - `Placements`: `decide` through your backend's `/crawlclick/decide`, with a 400 ms deadline, no
